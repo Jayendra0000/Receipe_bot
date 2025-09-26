@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorBot - Your AI Recipe Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">🍳 FlavorBot</div>
+            <div class="tagline">Your AI-Powered Culinary Companion</div>
+        </header>
+
+        <div class="main-content">
+            <div class="hero-section">
+                <h1 class="hero-title">Cook Smarter, Not Harder</h1>
+                <p class="hero-subtitle">Discover personalized recipes, get cooking tips, and create delicious meals with the help of AI. From quick weeknight dinners to gourmet masterpieces.</p>
+                <button class="cta-button" onclick="focusChat()">Start Cooking →</button>
+            </div>
+
+            <div class="chat-container">
+                <div class="chat-header">
+                    💬 Chat with FlavorBot
+                </div>
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message">
+                        <div class="bot-message">
+                            👋 Hi there! I'm FlavorBot, your personal recipe assistant. What would you like to cook today? I can help you find recipes, suggest ingredients, or answer any cooking questions!
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-container">
+                    <div class="chat-input-wrapper">
+                        <textarea class="chat-input" id="chatInput" placeholder="Ask me anything about recipes..." onkeypress="handleKeyPress(event)" rows="1"></textarea>
+                        <button class="send-button" onclick="sendMessage()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="quick-actions">
+                    <button class="quick-btn" onclick="quickAction('quick dinner')">Quick Dinner</button>
+                    <button class="quick-btn" onclick="quickAction('healthy')">Healthy</button>
+                    <button class="quick-btn" onclick="quickAction('dessert')">Dessert</button>
+                    <button class="quick-btn" onclick="quickAction('vegetarian')">Vegetarian</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2 class="features-title">What Makes FlavorBot Special?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🔍</span>
+                    <h3 class="feature-title">Smart Recipe Search</h3>
+                    <p class="feature-description">Find recipes based on ingredients you have, dietary preferences, cooking time, or cuisine type. Our AI understands your needs.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <h3 class="feature-title">Instant Cooking Help</h3>
+                    <p class="feature-description">Get real-time answers to cooking questions, substitution suggestions, and step-by-step guidance for any recipe.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <h3 class="feature-title">Personalized Suggestions</h3>
+                    <p class="feature-description">Receive tailored recipe recommendations based on your taste preferences, skill level, and available cooking time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load config.js first, then script.js -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
